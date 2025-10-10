@@ -8,7 +8,7 @@
 body {
   font-family: Arial, sans-serif;
   line-height: 1.6;
-  background-color: #f4f4f4;
+  background-color: lightblue;
   color: #333;
   padding: 20px;
 }
@@ -49,6 +49,7 @@ h2 {
 
 /* Footer */
 footer {
+  background-color: #0077cc;
   text-align: center;
   margin-top: 40px;
   font-size: 0.9em;
